@@ -99,7 +99,7 @@ Each string analyzed is stored with these computed properties:
 ### 1. Add - Analyze a String  
 
 **Request:**  
-```http
+```
 POST /strings
 Content-Type: application/json
 
@@ -126,14 +126,14 @@ Response (201 Created):
 ### 2. Retrieve a String by Value
 Request:
 
-```http
+```
 GET /strings/madam
 
 Response (200 OK):
 {
   "id": "f1c9645dbc14efddc7d8a322685f26eb",
   "value": "madam",
-  "properties": { /* same as above */ },
+  "properties": { "/* same as above */" },
   "created_at": "2025-08-27T10:00:00Z"
 }
 ```
@@ -141,7 +141,7 @@ Response (200 OK):
 ### 3. Get All Strings with Filters
 Request:
 
-```http
+```
 GET /strings?is_palindrome=true&min_length=3&max_length=10
 
 Response:
@@ -150,7 +150,7 @@ Response:
     {
       "id": "f1c9645dbc14efddc7d8a322685f26eb",
       "value": "madam",
-      "properties": { /* ... */ },
+      "properties": { "/* ... */" },
       "created_at": "2025-08-27T10:00:00Z"
     }
   ],
@@ -166,7 +166,7 @@ Response:
 ### 4. NLP Query Filter
 Request:
 
-```http
+```
 GET /strings/filter-by-natural-language?query=all%20single%20word%20palindromic%20strings
 
 Response:
@@ -175,7 +175,7 @@ Response:
     {
       "id": "f1c9645dbc14efddc7d8a322685f26eb",
       "value": "madam",
-      "properties": { /* ... */ },
+      "properties": { "/* ... */" },
       "created_at": "2025-08-27T10:00:00Z"
     }
   ],
@@ -193,7 +193,7 @@ Response:
 ### 5. Delete a String
 Request:
 
-```http
+```
 DELETE /strings/madam
 
 Response:
@@ -330,4 +330,5 @@ app.listen(port, () => {
 ## Author
 Osazuwa Ogbebor (Matthew Osazuwa)
 Developer
+
 GitHub: @osazuwamatthewogbebor
